@@ -1,0 +1,13 @@
+country,continent,year,population,growth_rate
+China,Asia,2000,1262645000,
+China,Asia,2010,1337705000,5.94
+China,Asia,2020,1402112000,4.81
+India,Asia,2000,1053481000,
+India,Asia,2010,1230985000,16.85
+India,Asia,2020,1380004000,12.11
+Pakistan,Asia,2000,138523000,
+Pakistan,Asia,2010,179424643,29.53
+Pakistan,Asia,2020,220892331,23.11
+USA,North America,2000,282162411,
+USA,North America,2010,309327143,9.63
+USA,North America,2020,331449281,7.15
