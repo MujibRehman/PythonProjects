@@ -1,7 +1,9 @@
 import csv
+from pathlib import Path
 from utils import calculate_average, calculate_grade
 
-DATA_FILE = "data/students.csv"
+BASE_DIR = Path(__file__).resolve().parent
+DATA_FILE = BASE_DIR / "data" / "students.csv"
 
 
 def load_students_data(file_path):

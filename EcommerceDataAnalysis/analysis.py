@@ -1,7 +1,9 @@
 import pandas as pd
 import numpy as np
+from pathlib import Path
 
-DATA_FILE = "data/orders.csv"
+BASE_DIR = Path(__file__).resolve().parent
+DATA_FILE = BASE_DIR / "data" / "orders.csv"
 
 
 def load_data(file_path):
@@ -72,9 +74,9 @@ def export_reports(category_sales, customer_sales, monthly_sales):
     """
     Export analysis results to CSV files.
     """
-    category_sales.to_csv("revenue_by_category.csv")
-    customer_sales.to_csv("revenue_by_customer.csv")
-    monthly_sales.to_csv("monthly_sales.csv")
+    category_sales.to_csv(BASE_DIR / "revenue_by_category.csv")
+    customer_sales.to_csv(BASE_DIR / "revenue_by_customer.csv")
+    monthly_sales.to_csv(BASE_DIR / "monthly_sales.csv")
 
 
 def main():

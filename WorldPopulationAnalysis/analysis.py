@@ -1,5 +1,6 @@
 import pandas as pd
 import numpy as np
+from pathlib import Path
 from visualizations import (
     plot_population_trend,
     plot_continent_population,
@@ -7,7 +8,8 @@ from visualizations import (
 )
 
 
-DATA_FILE = "data/population.csv"
+BASE_DIR = Path(__file__).resolve().parent
+DATA_FILE = BASE_DIR / "data" / "population.csv"
 
 
 def load_data(file_path):
@@ -70,8 +72,8 @@ def export_results(df, continent_population):
     """
     Export analysis results to CSV files.
     """
-    df.to_csv("population_with_growth.csv", index=False)
-    continent_population.to_csv("continent_population.csv")
+    df.to_csv(BASE_DIR / "population_with_growth.csv", index=False)
+    continent_population.to_csv(BASE_DIR / "continent_population.csv")
 
 def main():
     df = load_data(DATA_FILE)
