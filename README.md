@@ -49,7 +49,7 @@ python analysis.py
 - Virtual environments and Python cache files are ignored through `.gitignore`.
 - Some projects generate CSV outputs when the scripts are run.
 
-## Screenshot
+## Screenshots / Sample Outputs
 <img width="480" height="544" alt="image" src="https://github.com/user-attachments/assets/0bc60c7a-3f7e-4e78-9442-0cc1438fb1c1" />
 <img width="507" height="521" alt="image" src="https://github.com/user-attachments/assets/1d9bf805-7bca-4f50-9605-97665e8b6c24" />
 <img width="421" height="487" alt="image" src="https://github.com/user-attachments/assets/3eb7096a-2a08-4748-a8fa-a25f40b3c554" />
